@@ -1,0 +1,9 @@
+FullName,Email,Phone,HireDate,DepartmentName,PositionTitle,Salary,BirthDate
+Ivan Ivanov,ivan@company.ru,79161234567,2022-01-15,IT,Developer,85000,1995-05-20
+Maria Petrova,maria@company.ru,79162345678,2021-03-10,HR,HR Manager,95000,1992-11-30
+Alexey Sidorov,alex@company.ru,79163456789,2023-06-01,Finance,Accountant,70000,1998-02-14
+Elena Smirnova,elena@company.ru,79164567890,2020-09-20,Marketing,Marketer,80000,1996-07-25
+Sergey Kuznetsov,sergey@company.ru,79165678901,2022-11-05,IT,Project Manager,110000,1990-03-12
+Anna Volkova,anna@company.ru,79166789012,2024-01-20,HR,HR Manager,98000,1993-08-15
+Dmitry Sokolov,dmitry@company.ru,79167890123,2021-07-12,Finance,Accountant,75000,1997-12-05
+Olga Petrova,olga@company.ru,79168901234,2023-04-18,Marketing,Marketer,82000,1994-06-30
